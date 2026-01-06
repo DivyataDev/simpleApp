@@ -1,0 +1,9 @@
+#Ignore node modules
+node/
+
+#Ignore env files
+.env
+
+#Ignore build folders
+dist/
+build/
